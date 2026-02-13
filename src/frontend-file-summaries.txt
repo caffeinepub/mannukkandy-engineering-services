@@ -1,0 +1,19 @@
+{
+  "frontend/src/App.tsx": "Main application component that orchestrates all sections (Hero, About, Services, Highlights, Projects, Contact, Inquiries) with smooth scroll navigation and toast notifications.",
+  "frontend/src/components/site/SiteHeader.tsx": "Responsive header with company logo, branding, and navigation menu that collapses into a Sheet drawer on mobile devices.",
+  "frontend/src/components/site/HeroSection.tsx": "Hero section featuring company branding, value proposition, hero image background, and call-to-action buttons.",
+  "frontend/src/components/site/AboutSection.tsx": "About section with three feature cards highlighting construction excellence, skilled manpower, and quality commitment.",
+  "frontend/src/components/site/ServicesSection.tsx": "Services section displaying three main service offerings (Construction, Manpower Supply, Engineering) with icons, descriptions, and feature badges.",
+  "frontend/src/components/site/HighlightsSection.tsx": "Why Choose Us section with four highlight cards showcasing safety, quality, on-time delivery, and skilled workforce.",
+  "frontend/src/components/site/ProjectsSection.tsx": "Projects showcase section displaying three sample project cards with images, titles, locations, and descriptions.",
+  "frontend/src/components/site/ContactSection.tsx": "Contact section combining business contact information card and the contact form component.",
+  "frontend/src/components/site/ContactForm.tsx": "Validated contact form with name, phone, email, and message fields that submits inquiries to the backend with success/error handling.",
+  "frontend/src/components/site/SectionHeader.tsx": "Reusable section header component with title, subtitle, and decorative separator for consistent section styling.",
+  "frontend/src/components/site/SiteFooter.tsx": "Footer with company information, quick links, services list, copyright notice, and Caffeine.ai attribution.",
+  "frontend/src/components/inquiries/InquiriesSection.tsx": "Internal dashboard displaying submitted inquiries in a table format with empty states, error handling, and refresh functionality.",
+  "frontend/src/hooks/useSubmitInquiry.ts": "React Query mutation hook for submitting contact form inquiries to the backend and invalidating the inquiries cache.",
+  "frontend/src/hooks/useInquiries.ts": "React Query hook for fetching sorted contact form inquiries from the backend.",
+  "frontend/src/index.css": "Global styles with industrial-themed OKLCH color system (charcoal/graphite with safety orange accents) for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended theme including industrial color palette, Inter font family, custom shadows, and animation settings.",
+  "frontend/index.html": "HTML entry point with SEO meta tags describing construction and manpower supply services."
+}

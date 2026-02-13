@@ -1,0 +1,182 @@
+{
+  "kind": "build_request",
+  "title": "Marketing website for Mannukkandy Engineering Services (Construction & Manpower Supply)",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a responsive marketing website for the company “Mannukkandy Engineering Services” with clear sections for Construction and Manpower Supply, suitable for desktop and mobile.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a website site for my company Mannukkandy Engineering Services\nIt is a Construction and manpower supply company"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Site renders correctly on mobile and desktop screen sizes (no horizontal scroll, readable typography).",
+        "Company name “Mannukkandy Engineering Services” is clearly visible on the site.",
+        "Content is in English."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement a multi-page (or clearly separated single-page sections) information architecture with navigation links for: Home, About, Services, Projects, and Contact.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a website site for my company Mannukkandy Engineering Services"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation is visible and usable on mobile (collapsed menu) and desktop (full menu).",
+        "Each navigation item scrolls to or routes to the correct section/page.",
+        "The Services section includes at least: Construction Services and Manpower Supply (staffing) with short descriptions."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add a Projects/Work section that can display a list/grid of completed or sample projects with: project title, location (optional), short description, and an image placeholder.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Projects section displays at least 3 sample entries (content can be placeholder, but realistic).",
+        "Each project card shows a title, a short description, and an image (using provided/generated static assets)."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add a Contact section with a contact form (Name, Phone, Email, Message) and business contact details (company name, service area text, phone/email placeholders).",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form validates required fields (Name, Phone or Email, Message) before submission.",
+        "On successful submission, the user sees a clear success confirmation and the form resets.",
+        "Business contact details are displayed in English text and are easy to find."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement backend storage for contact form inquiries in the single Motoko actor, including an API to create an inquiry and an API to list inquiries (admin view can be simple and unauthenticated for now unless specified later).",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend exposes a method to submit an inquiry with the fields: name, phone, email, message, createdAt.",
+        "Backend persists inquiries across canister upgrades using stable storage patterns appropriate for Motoko.",
+        "Backend exposes a method to list stored inquiries and returns them in reverse-chronological order."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a simple internal “Inquiries” page/section in the frontend that lists submitted contact inquiries (timestamp, name, phone/email, message) so the team can verify submissions are being saved.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Inquiries view fetches data from the backend list API and renders a readable list/table.",
+        "Empty state is shown when there are no inquiries.",
+        "Errors fetching inquiries are handled with a visible message and retry option."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Apply a coherent visual theme suitable for a construction/manpower company (industrial, professional), including consistent color palette, typography, spacing, and components (buttons, cards, section headers). Avoid blue/purple as the primary brand palette.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Theme is consistent across all sections/pages (same button styles, heading hierarchy, spacing system).",
+        "Primary palette is not blue/purple; use an industrial palette (e.g., charcoal/graphite with safety-orange or sand accents).",
+        "All interactive elements have visible hover/focus states and meet basic accessibility contrast expectations."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Add basic SEO and trust elements: page title/meta description, footer with copyright, and a short ‘Why choose us’/highlights section (e.g., safety, quality, on-time delivery, skilled workforce).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Browser tab title includes “Mannukkandy Engineering Services”.",
+        "Meta description exists and describes construction and manpower supply services.",
+        "Footer includes company name and a copyright line.",
+        "Highlights/Why-choose-us section contains at least 3 bullet points in English."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Place required generated images into frontend static assets and use them in the UI (do not serve images through the backend). Store them under frontend/public/assets/generated and reference them from the site.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images are present under frontend/public/assets/generated.",
+        "Hero, logo, and service visuals are displayed on the site using static asset paths.",
+        "No backend endpoints are used to fetch/serve these images."
+      ]
+    }
+  ],
+  "constraints": [
+    "Backend must remain a single Motoko actor (no additional backend services).",
+    "Do not edit files under frontend immutable paths (frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui); compose around them instead.",
+    "No third-party auth providers; only Internet Identity is supported if authentication is added later."
+  ],
+  "nonGoals": [
+    "Online payments, invoicing, or e-commerce features.",
+    "Real-time chat, push notifications, SMS, or email delivery integrations.",
+    "Integration with external databases or cloud hosting providers.",
+    "Advanced CMS editing experience for non-technical admins (can be considered later)."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Company logo mark + wordmark in an industrial style, no background (mannukkandy-logo.dim_512x512.png)",
+      "Wide hero banner showing a construction scene with subtle manpower/team presence, modern and realistic (hero-construction.dim_1600x700.png)",
+      "Three minimal service illustrations/icons in a consistent style: construction, workforce/manpower, and engineering/supervision (service-icons-set.dim_1024x512.png)",
+      "Subtle textured background pattern (e.g., concrete/steel texture) suitable for section backgrounds (industrial-texture.dim_1600x900.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [
+      "Build a marketing website for Mannukkandy Engineering Services (construction and manpower supply company)."
+    ],
+    "goalsToRemove": [],
+    "preferencesToAdd": [
+      "Use English for user-facing website content."
+    ],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

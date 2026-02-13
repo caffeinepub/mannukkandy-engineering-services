@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Create a company website for Mannukkandy Engineering Services (construction and manpower supply company).",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Company logo mark + wordmark in an industrial style, no background (mannukkandy-logo.dim_512x512.png)\n- Wide hero banner showing a construction scene with subtle manpower/team presence, modern and realistic (hero-construction.dim_1600x700.png)\n- Three minimal service illustrations/icons in a consistent style: construction, workforce/manpower, and engineering/supervision (service-icons-set.dim_1024x512.png)\n- Subtle textured background pattern (e.g., concrete/steel texture) suitable for section backgrounds (industrial-texture.dim_1600x900.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-marketing-website-for-the-company-mannukkandy-engineering-services-with-clear-sections-for-construction-and-manpower-supply-suitable-for-desktop-and-mobile",
+      "title": "Create a responsive marketing website for the company “Mannukkandy Engineering Services” with clear sections for Construction and Manpower Supply, suitable for desktop and mobile.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-multi-page-or-clearly-separated-single-page-sections-information-architecture-with-navigation-links-for-home-about-services-projects-and-contact",
+      "title": "Implement a multi-page (or clearly separated single-page sections) information architecture with navigation links for: Home, About, Services, Projects, and Contact.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-projects-work-section-that-can-display-a-list-grid-of-completed-or-sample-projects-with-project-title-location-optional-short-description-and-an-image-placeholder",
+      "title": "Add a Projects/Work section that can display a list/grid of completed or sample projects with: project title, location (optional), short description, and an image placeholder.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-section-with-a-contact-form-name-phone-email-message-and-business-contact-details-company-name-service-area-text-phone-email-placeholders",
+      "title": "Add a Contact section with a contact form (Name, Phone, Email, Message) and business contact details (company name, service area text, phone/email placeholders).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-simple-internal-inquiries-page-section-in-the-frontend-that-lists-submitted-contact-inquiries-timestamp-name-phone-email-message-so-the-team-can-verify-submissions-are-being-saved",
+      "title": "Create a simple internal “Inquiries” page/section in the frontend that lists submitted contact inquiries (timestamp, name, phone/email, message) so the team can verify submissions are being saved.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-visual-theme-suitable-for-a-construction-manpower-company-industrial-professional-including-consistent-color-palette-typography-spacing-and-components-buttons-cards-section-headers-avoid-blue-purple-as-the-primary-brand-palette",
+      "title": "Apply a coherent visual theme suitable for a construction/manpower company (industrial, professional), including consistent color palette, typography, spacing, and components (buttons, cards, section headers). Avoid blue/purple as the primary brand palette.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-basic-seo-and-trust-elements-page-title-meta-description-footer-with-copyright-and-a-short-why-choose-us-highlights-section-e-g-safety-quality-on-time-delivery-skilled-workforce",
+      "title": "Add basic SEO and trust elements: page title/meta description, footer with copyright, and a short ‘Why choose us’/highlights section (e.g., safety, quality, on-time delivery, skilled workforce).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-place-required-generated-images-into-frontend-static-assets-and-use-them-in-the-ui-do-not-serve-images-through-the-backend-store-them-under-frontend-public-assets-generated-and-reference-them-from-the-site",
+      "title": "Place required generated images into frontend static assets and use them in the UI (do not serve images through the backend). Store them under frontend/public/assets/generated and reference them from the site.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build a marketing website for Mannukkandy Engineering Services (construction and manpower supply company).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Implement backend storage for contact form inquiries in the single Motoko actor, including an API to create an inquiry and an API to list inquiries (admin view can be simple and unauthenticated for now unless specified later).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Mannukkandy Engineering Services",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
